@@ -1,6 +1,8 @@
 # Openmaus — Vagas
 
-Departamento **Vagas** do [MausBot](https://github.com/jvoliveirafinancasdados), pronto para importar. São oito bots especializados que cuidam de uma busca de emprego de ponta a ponta: encontrar vagas de Dados, BI e Análise de Negócios, qualificar as que valem a pena, preparar currículo e LinkedIn, responder testes, treinar entrevistas e deixar a candidatura pronta no portal.
+Time pessoal **Vagas**, pronto para importar no [OpenMausBot](https://github.com/milind-soni/OpenMausBot). São oito bots especializados que cuidam de uma busca de emprego de ponta a ponta: encontrar vagas de Dados, BI e Análise de Negócios, qualificar as que valem a pena, preparar currículo e LinkedIn, responder testes, treinar entrevistas e deixar a candidatura pronta no portal.
+
+> **Time pessoal, não departamento oficial.** Este repositório é um time montado e mantido por [João Victor Oliveira](https://github.com/jvoliveirafinancasdados): os bots, as skills e as automações são uma curadoria pessoal. O `team.md` segue o formato padrão de exportação do OpenMausBot, mas o time é dele. O OpenMausBot é criação de [Milind Soni](https://github.com/milind-soni/OpenMausBot).
 
 > **Modelo compartilhado.** Ao importar, bots, skills, conversas de grupo e automações chegam como cópias novas: as automações começam **pausadas** e o histórico de conversa **nunca** é compartilhado. Quem importa decide quando ligar cada rotina.
 
@@ -8,7 +10,7 @@ Departamento **Vagas** do [MausBot](https://github.com/jvoliveirafinancasdados),
 
 ## O que é
 
-- Um **departamento de bots** empacotado como um único arquivo (`vagas/team.md`) mais uma pasta de skills — o formato que o MausBot consome em *+ → Import…*.
+- Um **time de bots** empacotado como um único arquivo (`vagas/team.md`) mais uma pasta de skills — o formato que o OpenMausBot consome em *+ → Import…*.
 - **Oito papéis** com fronteiras claras, para não haver dois bots fazendo o mesmo trabalho.
 - **Três skills** reutilizáveis, que também funcionam fora do time, em qualquer agente de IA.
 - **Três automações** que rodam o radar em horário comercial, já pausadas na instalação.
@@ -17,13 +19,13 @@ O time é calibrado para um perfil de **Analista de Dados/BI** (SQL, Python e Po
 
 ## Como importar
 
-**No MausBot**
+**No OpenMausBot**
 
 1. `+` → **Import…**
 2. Cole o link desta pasta: `https://github.com/jvoliveirafinancasdados/Openmaus---vagas`
 3. Revise os bots e as skills importados e ligue as automações que quiser.
 
-**Fora do MausBot**
+**Fora do OpenMausBot**
 
 Entregue o arquivo `vagas/team.md` e a pasta `vagas/skills/` a qualquer agente de IA e peça que ele atue como esses bots. O frontmatter do `team.md` traz identidade, papéis, skills e rotinas; o corpo em Markdown é a versão legível do mesmo conteúdo.
 
@@ -135,4 +137,6 @@ Ao mexer nele:
 
 ## Sobre
 
-Departamento compartilhado pelo [MausBot](https://github.com/jvoliveirafinancasdados), id `vagas`, categoria *Community*, setup de ~8 minutos, sem conexões obrigatórias. A licença não está definida no frontmatter (`license: Unspecified`) — defina-a antes de redistribuir.
+Time pessoal **Vagas** — id `vagas`, release `1.0.0`, setup de ~8 minutos, sem conexões obrigatórias — mantido por [João Victor Oliveira](https://github.com/jvoliveirafinancasdados) sobre o [OpenMausBot](https://github.com/milind-soni/OpenMausBot), criação de [Milind Soni](https://github.com/milind-soni/OpenMausBot).
+
+O frontmatter do `team.md` mantém o formato padrão de exportação do OpenMausBot (`category: Community`, `author: Community`, `license: Unspecified`); a licença não está definida — defina-a antes de redistribuir.
